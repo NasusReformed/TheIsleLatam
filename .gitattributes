@@ -4,3 +4,4 @@
 *.blend1 filter=lfs diff=lfs merge=lfs -text
 *.blend filter=lfs diff=lfs merge=lfs -text
 *.tga filter=lfs diff=lfs merge=lfs -text
+FBX_Oficiales/**/*.fbx filter=lfs diff=lfs merge=lfs -text
